@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="modviewer"
+version="1.9.0-alpha.1"
+displayName="Mod Viewer (Unofficial NeoForge Port)"
+authors="haykam821 (original), Hari_Porter (unofficial NeoForge adaptation)"
+displayURL="https://modrinth.com/mod/mod-viewer/version/9Iw7koI2"
+description="Operator-only GUI and offline dependency declarations for installed server mods, including incoming declarations. No client inspection, network lookups, or item operations."
+[[dependencies.modviewer]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.modviewer]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

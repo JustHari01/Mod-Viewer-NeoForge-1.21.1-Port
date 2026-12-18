@@ -1,0 +1,10 @@
+Unofficial, AI-assisted NeoForge adaptation of Mod Viewer by haykam821 (MIT).
+Exact original Fabric release: https://modrinth.com/mod/mod-viewer/version/9Iw7koI2
+Exact original MIT source: https://github.com/haykam821/Mod-Viewer/tree/efd3e282bfc52f6b20346c1c8770b50563e1f1b3
+Original permission level 2 is retained as a strict native requirement. No client
+mod enumeration, descriptions, filesystem data, URLs, external lookups, logs,
+or custom networking. No upstream UI libraries, pack, screenshots or icons.
+Native read-only mod listing and outgoing declarations plus new searchable
+offline operator text and incoming dependency drill-down. These show declared
+current loader metadata, not runtime compatibility, security or enforced order.
+Original Fabric permission-provider integration and free-form descriptions are omitted.
